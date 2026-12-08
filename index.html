@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Media Ajar Interaktif - Mar'atus Sholihah</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR STICKY & PROGRESS BAR -->
+  <nav class="navbar">
+    <div class="nav-inner">
+      <a href="#top" class="nav-brand">୨୧ Portofolio PAI</a>
+      <div class="nav-links">
+        <a href="#profil">Profil</a>
+        <a href="#konsep">Konsep Materi</a>
+        <a href="#media">Media Ajar</a>
+        <a href="#dokumentasi">Dokumentasi</a>
+        <a href="#observasi">Laporan PPT</a>
+      </div>
+    </div>
+    <div class="scroll-progress" id="scroll-progress"></div>
+  </nav>
+
+  <!-- SAMPUL UTAMA -->
+  <header class="hero" id="top">
+    <div class="orb orb-pink"></div>
+    <div class="orb orb-blue"></div>
+    <div class="container hero-content">
+      <span class="badge">୨୧ Tugas Mata Kuliah Literasi TIK Dan Media Pembelajaran ୨୧</span>
+      <h1>Media Pembelajaran Interaktif PAI</h1>
+      <div class="typewriter-wrap">
+        <span id="typewriter-text"></span><span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-sub">Implementasi Pembelajaran Berbasis Genially di Kelas XII-4 SMA Kartika XIX-2 Bandung</p>
+      <a href="#media" class="btn">Coba Media Pembelajaran &darr;</a>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- BAGIAN 1: PROFIL PENGEMBANG & SEKOLAH -->
+    <section id="profil" class="grid-2 reveal">
+      <div class="card">
+        <h2><span class="ornament">୨୧</span> Profil Pengembang</h2>
+        <div class="avatar-wrapper">
+          <img src="img/profil1.jpeg" alt="Foto Profil Mar'atus Sholihah" class="avatar">
+          <div>
+            <strong>Mahasiswa Pengembang</strong><br>
+            <small>Kelompok 10 &bull; PAI</small>
+          </div>
+        </div>
+        <ul class="info-list">
+          <li><strong>Nama:</strong> Mar'atus Sholihah</li>
+          <li><strong>NIM:</strong> 2402687</li>
+          <li><strong>Prodi / Kelas:</strong> Ilmu Pendidikan Agama Islam &amp; 5A</li>
+          <li><strong>Universitas:</strong> Universitas Pendidikan Indonesia</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2><span class="ornament">୨୧</span> Profil Sekolah Mitra</h2>
+        <div class="avatar-wrapper">
+          <img src="img/profilsekolah.jpeg" alt="Foto SMA Kartika XIX-2 Bandung" class="avatar">
+          <div>
+            <strong>SMA Kartika XIX-2 Bandung</strong><br>
+            <small>Sekolah Mitra Observasi &amp; Implementasi</small>
+          </div>
+        </div>
+        <ul class="info-list">
+          <li><strong>Nama Sekolah:</strong> SMA Kartika XIX-2 Bandung</li>
+          <li><strong>Alamat:</strong> Jl. Pak Gatot Raya No. 73, Gegerkalong, Kec. Sukasari, Kota Bandung</li>
+          <li><strong>Kelas Sasaran:</strong> Kelas XII-4</li>
+          <li><strong>Guru Pamong:</strong> Bapak Ujang Suhaya</li>
+        </ul>
+        <p class="mt-1">Pembelajaran Pendidikan Agama Islam (PAI) di jenjang SMA sering kali terasa monoton apabila hanya mengandalkan media presentasi (PPT) konvensional yang penuh teks. Oleh karena itu, media ajar ini diterapkan untuk menciptakan suasana kelas yang lebih hidup sekaligus membantu siswa memahami materi PAI secara lebih kontekstual.</p>
+      </div>
+    </section>
+
+    <!-- BAGIAN 2: KARTU KONSEP INTERAKTIF (3D FLIP CARDS) -->
+    <section id="konsep" class="card reveal">
+      <h2><span class="ornament">୨୧</span> Pilar Materi &amp; Pendekatan Kelas</h2>
+      <p>Klik pada masing-masing kartu di bawah ini untuk membalik dan melihat ringkasan materi <em>Cinta Tanah Air dan Moderasi Beragama</em>:</p>
+
+      <div class="flip-grid">
+        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+          <div class="flip-card-inner">
+            <div class="flip-front">
+              <strong>📖 Q.S. Al-Qasas: 85</strong>
+              <p style="font-size:0.86rem; margin-top:4px;">Dalil Cinta Tanah Air</p>
+              <span class="tap-hint">Klik untuk membalik ↻</span>
+            </div>
+            <div class="flip-back">
+              <p>Menjelaskan keteladanan kecintaan Rasulullah SAW terhadap tanah kelahirannya (Makkah) sebagai bagian dari nilai keimanan dan kebangsaan.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+          <div class="flip-card-inner">
+            <div class="flip-front">
+              <strong>⚖️ Q.S. Al-Baqarah: 143</strong>
+              <p style="font-size:0.86rem; margin-top:4px;">Konsep Ummatan Wasathan</p>
+              <span class="tap-hint">Klik untuk membalik ↻</span>
+            </div>
+            <div class="flip-back">
+              <p>Menegaskan peran umat Islam sebagai umat pertengahan yang adil, toleran, seimbang, serta menjauhi sikap ekstrem dalam kehidupan sosial.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-card" onclick="this.classList.toggle('flipped')">
+          <div class="flip-card-inner">
+            <div class="flip-front">
+              <strong>💡 Desain Ramah Inklusi</strong>
+              <p style="font-size:0.86rem; margin-top:4px;">Visual &amp; Stimulasi Dua Arah</p>
+              <span class="tap-hint">Klik untuk membalik ↻</span>
+            </div>
+            <div class="flip-back">
+              <p>Dirancang dengan navigasi interaktif dan visual kontras agar mudah diikuti siswa visual, auditori, maupun siswa dengan hambatan pendengaran.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BAGIAN 3: DESKRIPSI & SEMATAN MEDIA AJAR GENIALLY -->
+    <section id="media" class="card reveal">
+      <h2><span class="ornament">୨୧</span> Media Ajar Interaktif (Genially)</h2>
+      <p>Media pembelajaran ini dikembangkan dalam bentuk presentasi interaktif berbasis web menggunakan platform Genially dengan topik bahasan <em>Cinta Tanah Air dan Moderasi Beragama</em>. Di dalam kelas, media ini ditampilkan melalui proyektor sebagai pusat aktivitas belajar, di mana siswa dilibatkan langsung untuk mengeklik tombol informasi, menelusuri studi kasus visual, hingga menjawab kuis singkat di setiap bagian materi.</p>
+
+      <!-- TAB INTERAKTIF RANGKAIAN MEDIA -->
+      <div class="media-tabs">
+        <button class="tab-btn active" onclick="switchMediaTab(0, this)">PPT Interaktif (Genially)</button>
+        <button class="tab-btn" onclick="switchMediaTab(1, this)">Video Pembahasan</button>
+        <button class="tab-btn" onclick="switchMediaTab(2, this)">Game Quiz</button>
+        <button class="tab-btn" onclick="switchMediaTab(3, this)">Flipbook Mandiri</button>
+      </div>
+      <div class="tab-panel" id="media-tab-panel">
+        <strong>PPT Interaktif Genially (Media Penyampaian Inti):</strong> Ditampilkan melalui proyektor sebagai pusat aktivitas belajar dua arah, di mana siswa mengeklik tombol informasi, menelusuri studi kasus visual, dan menjawab pertanyaan pemantik secara langsung.
+      </div>
+
+      <!-- KOTAK SEMATAN LANGSUNG GENIALLY -->
+      <div class="embed-container" id="genially-box">
+        <iframe src="https://view.genially.com/6afc24c7e033aaa1c2dc5cae" title="Media Pembelajaran Salindia Interaktif" allowfullscreen="true" scrolling="yes"></iframe>
+      </div>
+
+      <div class="media-actions">
+        <button class="btn-outline" id="btn-theater-genially" onclick="toggleTheaterMode('genially-box', 'btn-theater-genially')">⤢ Perlebar Tampilan</button>
+        <a href="https://view.genially.com/6afc24c7e033aaa1c2dc5cae" target="_blank" class="btn-outline">Buka Layar Penuh di Tab Baru &nearr;</a>
+      </div>
+    </section>
+
+    <!-- BAGIAN 4: HASIL & DOKUMENTASI (LIGHTBOX 5 FOTO) -->
+    <section id="dokumentasi" class="card reveal">
+      <h2><span class="ornament">୨୧</span> Hasil &amp; Dokumentasi Implementasi</h2>
+      <p>Penerapan media pembelajaran interaktif di kelas XII-4 SMA Kartika XIX-2 Bandung mendapatkan respons dan antusiasme yang sangat positif dari peserta didik, terlihat dari keaktifan siswa dalam merespons stimulasi dua arah serta tingginya minat mereka saat mengikuti evaluasi berbasis digital. Dari segi efektivitas, penggunaan PPT Interaktif Genially berjalan efektif dalam durasi 2 JP karena mampu menjembatani gaya belajar visual, auditori, dan kinestetik, sekaligus memudahkan siswa dalam kelas inklusi untuk menangkap poin utama materi. Selain itu, alur pembelajaran ini berhasil menjawab perhatian guru pamong PAI agar pemanfaatan media digital tetap terikat erat pada substansi materi sebagai alat ukur pemahaman siswa.</p>
+
+      <div class="gallery">
+        <figure onclick="openLightbox(0)">
+          <img src="img/kegiatan1.jpeg" alt="Dokumentasi 1" id="gal-img-0">
+          <figcaption id="gal-cap-0">Penjelasan materi di kelas</figcaption>
+        </figure>
+        <figure onclick="openLightbox(1)">
+          <img src="img/kegiatan2.jpeg" alt="Dokumentasi 2" id="gal-img-1">
+          <figcaption id="gal-cap-1">Penjelasan materi di kelas</figcaption>
+        </figure>
+        <figure onclick="openLightbox(2)">
+          <img src="img/kegiatan3.jpeg" alt="Dokumentasi 3" id="gal-img-2">
+          <figcaption id="gal-cap-2">Siswa mencoba media pembelajaran</figcaption>
+        </figure>
+        <figure onclick="openLightbox(3)">
+          <img src="img/kegiatan4.jpeg" alt="Dokumentasi 4" id="gal-img-3">
+          <figcaption id="gal-cap-3">Foto bersama siswa</figcaption>
+        </figure>
+        <figure onclick="openLightbox(4)">
+          <img src="img/kegiatan5.jpeg" alt="Dokumentasi 5" id="gal-img-4">
+          <figcaption id="gal-cap-4">Foto bersama siswa</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- BAGIAN 5: SEMATAN PPT HASIL OBSERVASI (CANVA) -->
+    <section id="observasi" class="card reveal">
+      <h2><span class="ornament">୨୧</span> Slide Laporan Hasil Observasi (Canva)</h2>
+      <p>Berikut adalah pemaparan lengkap hasil observasi dan penerapan bahan ajar oleh Kelompok 10 di kelas XII-4 SMA Kartika XIX-2 Bandung. Gunakan tombol navigasi pada bingkai di bawah untuk menggeser setiap slide:</p>
+
+      <!-- KOTAK SEMATAN LANGSUNG CANVA -->
+      <div class="embed-container" id="canva-box">
+        <iframe src="https://www.canva.com/design/DAHcY-8NLt0/Ulky_rsTgQMM5Gj0m4ozkg/view" title="PPT Hasil Observasi Kelompok 10" allowfullscreen="allowfullscreen" allow="fullscreen"></iframe>
+      </div>
+
+      <div class="media-actions">
+        <button class="btn-outline" id="btn-theater-canva" onclick="toggleTheaterMode('canva-box', 'btn-theater-canva')">⤢ Perlebar Tampilan</button>
+        <a href="https://canva.link/zbw276465toehk3" target="_blank" class="btn-outline">Buka Slide Canva di Tab Baru &nearr;</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- MODAL LIGHTBOX FOTO -->
+  <div class="modal-overlay" id="lightbox-modal" onclick="closeLightbox()">
+    <div class="lightbox-box" onclick="event.stopPropagation()">
+      <img id="lightbox-img" src="" alt="Perbesaran Foto">
+      <p id="lightbox-caption" style="margin-top:12px; font-weight:600; color:#4a2538;"></p>
+      <div class="lightbox-controls">
+        <button class="btn-outline" onclick="changeLightbox(-1)">&larr; Sebelumnya</button>
+        <button class="btn" style="padding:8px 22px;" onclick="closeLightbox()">Tutup</button>
+        <button class="btn-outline" onclick="changeLightbox(1)">Berikutnya &rarr;</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOMBOL KEMBALI KE ATAS -->
+  <button class="back-to-top" id="back-to-top" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" title="Kembali ke atas">&uarr;</button>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="ribbon">୨୧ &bull; ୨୧ &bull; ୨୧</div>
+    <p>Disusun untuk Tugas Mata Kuliah Literasi TIK Dan Media Pembelajaran &bull; Dosen Pengampu: Achmad Faqihuddin, S.Pd., M.Pd.</p>
+    <p>&copy; 2026 Mar'atus Sholihah &mdash; Kelompok 10</p>
+  </footer>
+
+  <!-- SCRIPT ANIMASI & INTERAKSI -->
+  <script>
+    /* 1. Efek Ketik (Typewriter) di Hero */
+    const phrases = [
+      "Materi Cinta Tanah Air & Moderasi Beragama",
+      "Presentasi Interaktif Berbasis Genially",
+      "Pembelajaran PAI Ramah Kelas Inklusi"
+    ];
+    let phraseIdx = 0;
+    let charIdx = 0;
+    let isDeleting = false;
+
+    function typeLoop() {
+      const target = document.getElementById("typewriter-text");
+      const current = phrases[phraseIdx];
+      target.textContent = current.substring(0, charIdx);
+
+      if (!isDeleting && charIdx < current.length) {
+        charIdx++;
+        setTimeout(typeLoop, 55);
+      } else if (isDeleting && charIdx > 0) {
+        charIdx--;
+        setTimeout(typeLoop, 30);
+      } else {
+        isDeleting = !isDeleting;
+        if (!isDeleting) phraseIdx = (phraseIdx + 1) % phrases.length;
+        setTimeout(typeLoop, isDeleting ? 1600 : 400);
+      }
+    }
+    typeLoop();
+
+    /* 2. Reading Progress Bar & Tombol Back-to-Top */
+    window.addEventListener("scroll", () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const percent = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      document.getElementById("scroll-progress").style.width = percent + "%";
+
+      const backBtn = document.getElementById("back-to-top");
+      if (scrollTop > 320) backBtn.classList.add("show");
+      else backBtn.classList.remove("show");
+    });
+
+    /* 3. Scroll Reveal Animation */
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+
+    /* 4. Tab Interaktif Rangkaian Media */
+    const mediaDescriptions = [
+      "<strong>PPT Interaktif Genially (Media Penyampaian Inti):</strong> Ditampilkan melalui proyektor sebagai pusat aktivitas belajar dua arah, di mana siswa mengeklik tombol informasi, menelusuri studi kasus visual, dan menjawab pertanyaan pemantik secara langsung.",
+      "<strong>Video Pembahasan (Penguatan Audio-Visual):</strong> Disisipkan di tengah pematerian untuk mengakomodasi siswa bergaya belajar auditori-visual, mengatasi rasa jenuh, dan memberi gambaran nyata penerapan moderasi beragama.",
+      "<strong>Game Quiz (Evaluasi Interaktif):</strong> Digunakan sebagai instrumen evaluasi berbasis gim digital yang seru namun tetap terikat erat pada substansi materi PAI untuk mengukur pemahaman siswa.",
+      "<strong>Flipbook Mandiri (Bekal Belajar):</strong> Modul digital ringkas yang dapat diakses siswa melalui ponsel kapan saja setelah jam pelajaran usai sebagai pegangan belajar mandiri."
+    ];
+
+    function switchMediaTab(idx, btnEl) {
+      document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+      btnEl.classList.add("active");
+      const panel = document.getElementById("media-tab-panel");
+      panel.style.animation = "none";
+      panel.offsetHeight;
+      panel.style.animation = "fadeSlide 0.3s ease";
+      panel.innerHTML = mediaDescriptions[idx];
+    }
+
+    /* 5. Mode Fokus / Perlebar Embed (Genially & Canva) */
+    function toggleTheaterMode(boxId, btnId) {
+      const box = document.getElementById(boxId);
+      const btn = document.getElementById(btnId);
+      box.classList.toggle("theater");
+      btn.textContent = box.classList.contains("theater") ? "⤡ Ukuran Normal" : "⤢ Perlebar Tampilan";
+    }
+
+    /* 6. Lightbox Galeri Foto (5 Foto) */
+    let currentImgIdx = 0;
+    const totalPhotos = 5;
+
+    function openLightbox(idx) {
+      currentImgIdx = idx;
+      updateLightbox();
+      document.getElementById("lightbox-modal").classList.add("show");
+    }
+
+    function changeLightbox(step) {
+      currentImgIdx = (currentImgIdx + step + totalPhotos) % totalPhotos;
+      updateLightbox();
+    }
+
+    function updateLightbox() {
+      document.getElementById("lightbox-img").src = document.getElementById("gal-img-" + currentImgIdx).src;
+      document.getElementById("lightbox-caption").textContent = document.getElementById("gal-cap-" + currentImgIdx).textContent;
+    }
+
+    function closeLightbox() {
+      document.getElementById("lightbox-modal").classList.remove("show");
+    }
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape") closeLightbox();
+    });
+
+    /* 7. Partikel Kilau Pastel Lembut saat Klik */
+    document.addEventListener("click", (e) => {
+      if (e.target.closest("button, a, iframe, .flip-card, figure")) return;
+      const icons = ["୨୧", "✨", "🌸"];
+      const spark = document.createElement("span");
+      spark.className = "click-sparkle";
+      spark.textContent = icons[Math.floor(Math.random() * icons.length)];
+      spark.style.left = e.clientX + "px";
+      spark.style.top = e.clientY + "px";
+      spark.style.color = Math.random() > 0.5 ? "#d87098" : "#7aa9e2";
+      document.body.appendChild(spark);
+      setTimeout(() => spark.remove(), 800);
+    });
+  </script>
+
+</body>
+</html>
